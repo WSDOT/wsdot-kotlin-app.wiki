@@ -1,0 +1,1 @@
+The Android app is created using the recommended Android Jetpack App Architecture and uses many Jetpack architecture components and [Dagger](https://dagger.dev/dev-guide/) for dependency injection. For an in-depth look please see the [official guide to app architecture with Jetpack](https://developer.android.com/jetpack/guide#recommended-app-arch).
